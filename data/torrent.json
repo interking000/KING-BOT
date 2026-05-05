@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "port": 90,
+  "loop_iface": "lo",
+  "torrent_block": true,
+  "per_user_mbps": 2.5,
+  "log_sec": 15,
+  "journal_since": "2 hours ago"
+}

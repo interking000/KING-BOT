@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "port": 90,
+  "scan_sec": 0.1,
+  "lock_sec": 4
+}
